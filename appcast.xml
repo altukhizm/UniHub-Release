@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.1</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Adds tables to letters: insert a table, add or delete rows and columns, merge and split cells, and set header rows, column widths, fill, borders, padding, row height and alignment. Each change is one Undo step.&lt;/li&gt;
+  &lt;li&gt;Letters are edited on real A4 pages: a table that continues onto the next page keeps its columns and can repeat its header rows. Preview, PDF export and printing use the same pages.&lt;/li&gt;
+  &lt;li&gt;Arabic tables follow reading order, keep the system font, and keep every column in place.&lt;/li&gt;
+  &lt;li&gt;Tables are kept through copy and paste, saving, duplicating, Trash and finalizing.&lt;/li&gt;
+  &lt;li&gt;Fixes a crash when resizing the window while a letter is open.&lt;/li&gt;
+  &lt;li&gt;Clicking the letter text now deselects a field and hides its outline.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.1-13/UniHub-1.1-13.zip" length="14077434" type="application/octet-stream" sparkle:edSignature="6EHB+KcFmwPusfZFnNIe75G7Zj942TqMc9Yhej1jWjfc46vKmwoIiH3/3+TDYsY+/ayRAQVRyTmR51rdFoNtBw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.0</title>
       <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -21,6 +38,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4thuVYYmiAsXqXNBK2XgepgKZ/0ORokoVYWrmxmNlcMpqw6tU03XCKJImIGgBgy2x4H63/prrOmmsbj5X7pPCQ==
-length: 1492
+edSignature: VCbiEh3CJ6pxrFWKB20FqbEmu8/5/oZSYpwL9ojNfvlkmvcGHYLfnBiOm2XmnNVbtA5Ke3lbscJNMWzIb1JfDg==
+length: 2941
 -->
