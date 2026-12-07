@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.2</title>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.2&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Letters opens on a browser instead of the editor. View your letters as a list, a table or cards; sort them, show drafts, finalized or archived letters, and search by title, subject, recipient, reference, issuer or where they belong. Open a letter or create a new one to start editing; Back (⌘[) returns to the browser.&lt;/li&gt;
+  &lt;li&gt;Letters can belong to a unit, committee or project, separately from the stationery they are issued on. Choose it when you create a letter, or change it later from the letter's menu.&lt;/li&gt;
+  &lt;li&gt;Each unit, committee and project window now has a Letters card that lists its letters. Draft a new letter there: it is filed under that record, opens in the same window and suggests the right stationery.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.2-14/UniHub-1.2-14.zip" length="14281338" type="application/octet-stream" sparkle:edSignature="5RWgAMwRFXdkefHLbh2717eWE4gpCmsFwvQIFGSlka377P93QzmskbHE93VviW/+gY+Fq1w3AayLpAKb4K5qBg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.1</title>
       <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
@@ -38,6 +52,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VCbiEh3CJ6pxrFWKB20FqbEmu8/5/oZSYpwL9ojNfvlkmvcGHYLfnBiOm2XmnNVbtA5Ke3lbscJNMWzIb1JfDg==
-length: 2941
+edSignature: x/odLU2wgJ83/9/tJLljowMXiXuWY5xll7NBi8lnWJ7Har+N14e1WZPfkkmpdLg43Y6TB6WbEy2LP0mDQyLUDQ==
+length: 4329
 -->
