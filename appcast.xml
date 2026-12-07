@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.3</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.3&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Edit ▸ Undo (⌘Z) now reverses enrolling students, Add to Section, grade entry and attendance marking. Undo several steps in turn; if a record has changed since, UniHub explains why it can't undo and changes nothing.&lt;/li&gt;
+  &lt;li&gt;Every import can now be undone, including rosters, students and people. Right after an import, click Undo Import… in the summary or press ⌘Z. Undoing removes the enrolments the import added, restores the details it changed and moves people it created to Trash. Imports made before 1.3 keep their recovery point instead.&lt;/li&gt;
+  &lt;li&gt;Remove several students added to a section by mistake at once: select them in the class list and choose Remove selected students (added by mistake)….&lt;/li&gt;
+  &lt;li&gt;The section bar is tidier: Edit section, Duplicate section…, Assign instructor and Schedule… are now in its More (…) menu.&lt;/li&gt;
+  &lt;li&gt;The backup passphrase fields in Settings are easier to see.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.3-15/UniHub-1.3-15.zip" length="14373751" type="application/octet-stream" sparkle:edSignature="Scj/5gNkhiUuxEylcNcPiC4NjkHFeV783QCAg3iqO3m6BD9JtvJOw0SvpUpGJgf/DJH1k4e+x1i0mS/RRY5mDQ=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.2</title>
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
@@ -52,6 +68,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x/odLU2wgJ83/9/tJLljowMXiXuWY5xll7NBi8lnWJ7Har+N14e1WZPfkkmpdLg43Y6TB6WbEy2LP0mDQyLUDQ==
-length: 4329
+edSignature: MNz24GJQgzqC4WePFrQsGhqPz72riyUsvf/vGAdB89pAzl3QqZF9dV7QukCAFhLQHULPuw97Y00KzWYukCOyAw==
+length: 5941
 -->
