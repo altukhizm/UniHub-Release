@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.4</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.4&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Courses, Notes and Attachments now open on a browser like Letters: choose List, Table or Cards, sort, search and filter, and UniHub remembers your choices. Open an item to see it across the whole window; Back (⌘[) returns to the browser.&lt;/li&gt;
+  &lt;li&gt;Course cards carry a colour band that stays the same for each course. Note cards show the opening lines, right to left for notes written mostly in Arabic. Attachment cards show a preview of the file.&lt;/li&gt;
+  &lt;li&gt;Select several notes at once (⌘-click) to archive, move to Trash or duplicate them together.&lt;/li&gt;
+  &lt;li&gt;An attachment now opens on its own page with a preview: PDFs page by page, images directly. Open With Default App (⌘O) opens it in another app as before.&lt;/li&gt;
+  &lt;li&gt;macOS now remembers Calendar and Reminders access across updates. After this update it asks one last time; please allow it again.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.4-16/UniHub-1.4-16.zip" length="14602406" type="application/octet-stream" sparkle:edSignature="4/O/on/tpCzZaFo6hnf1SWZ2st25agkYXaxkMoRBCP57IuVrXbN16x8KJtyX29qpiKho1gEm4ClCbCy0gxZ5DA=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.3</title>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
@@ -68,6 +84,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MNz24GJQgzqC4WePFrQsGhqPz72riyUsvf/vGAdB89pAzl3QqZF9dV7QukCAFhLQHULPuw97Y00KzWYukCOyAw==
-length: 5941
+edSignature: uXKgpKtEW11It/fcHj8JYJa/7PPg+W8RNaN5YzMYdD6bRmY/GFvi6UtsdHkXrlUnRWNGZi0bkEldWJ0vZSpKCA==
+length: 7489
 -->
