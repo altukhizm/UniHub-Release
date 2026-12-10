@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.5</title>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.5&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Organisation units can now have their own colour, symbol or uploaded logo. Each unit keeps an independent appearance throughout the organisation tree and workspace.&lt;/li&gt;
+  &lt;li&gt;Notifications now bring task, event, class, committee, project and academic reminders together, with scheduling controls and a clearer notification centre.&lt;/li&gt;
+  &lt;li&gt;Teaching, People, Administration and Import &amp;amp; Export screens have been refined for clearer structure, smoother navigation and more consistent controls.&lt;/li&gt;
+  &lt;li&gt;Organisation branding and interface motion now remain consistent across detail pages, pickers and related records.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.5-17/UniHub-1.5-17.zip" length="15459492" type="application/octet-stream" sparkle:edSignature="tJ+eHp/RMKtKJzwdPq+EJ78tY9mTvt6p6YBWrvun8KD4yzoy2Z3ApSNOfqgi8+k3pm3xOSeDOlX1ItAekxD1Bg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.4</title>
       <sparkle:version>16</sparkle:version>
       <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
@@ -84,6 +99,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uXKgpKtEW11It/fcHj8JYJa/7PPg+W8RNaN5YzMYdD6bRmY/GFvi6UtsdHkXrlUnRWNGZi0bkEldWJ0vZSpKCA==
-length: 7489
+edSignature: q5Y2YmFbpVFQn50tASnbepx3Mw+I9Ga0jCisJW7LC+tp1oFmcFTlZb8rq8Njj55Y1Aa3mdAblbyDAxvdkuAXBg==
+length: 8789
 -->
