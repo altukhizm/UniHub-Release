@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.6</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.6&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Adding or editing a person now opens a card in the style of the Contacts app: a picture with initials beside the name, small labels such as “email” or “phone” you can change, a minus to remove a detail and a plus to add one, a star for the main email or phone, and date pickers instead of typed dates.&lt;/li&gt;
+  &lt;li&gt;Committees and projects can have their own symbol, emoji or logo, like institutions and units.&lt;/li&gt;
+  &lt;li&gt;Letters: add the signature, your name or one of your positions on their own; fields you add follow the letter text; place fields on any page, not only the first; choose line spacing (the default is a little wider); letterhead fonts are listed first; text colours are real colour swatches; and the “Text starts here” marker stays sharp when zoomed.&lt;/li&gt;
+  &lt;li&gt;Faster everyday use: Today, notification planning, search fields and the note editor do less work, and the database keeps its statistics up to date for quicker lookups.&lt;/li&gt;
+  &lt;li&gt;The badge picker stays open while you drag a logo in from Finder.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.6-18/UniHub-1.6-18.zip" length="15621888" type="application/octet-stream" sparkle:edSignature="bauY1RkoEfNA7IP+wOBhk0FA6lnMMJ70syWddBxtRGPA1J2yJTUfIbkgA/+IX9WaoJ+Q9bHU819Q1si1gaj2Cg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.5</title>
       <sparkle:version>17</sparkle:version>
       <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
@@ -99,6 +115,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q5Y2YmFbpVFQn50tASnbepx3Mw+I9Ga0jCisJW7LC+tp1oFmcFTlZb8rq8Njj55Y1Aa3mdAblbyDAxvdkuAXBg==
-length: 8789
+edSignature: XTi5bYixS/+Ea4JL8QaEd44GrZnL5/XzPxOkTl5NCdp37VFhCawcTE6CjUaVRBcyrliSIKThU3EHdnDVZtrcCg==
+length: 10508
 -->
