@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.6.1</title>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.6.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Notes have a new editor: a clear top bar with a save status, the text on a page of its own, a Write / Preview switch, a word count, and a Details panel beside the note for related records and backlinks when the window is wide enough.&lt;/li&gt;
+  &lt;li&gt;Reports have a new layout: report types as cards on the left, the choices and Generate Report in one place, and each table of a report in its own card with its number of rows.&lt;/li&gt;
+  &lt;li&gt;Reports no longer cut values short, PDFs are real A4 pages that keep every column, and statuses and roles show as words.&lt;/li&gt;
+  &lt;li&gt;A task's details panel no longer runs past its edges, and the task list's selection bar stays readable in narrower windows.&lt;/li&gt;
+  &lt;li&gt;Rows in the person window line up again after adding an appointment.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.6.1-19/UniHub-1.6.1-19.zip" length="15803225" type="application/octet-stream" sparkle:edSignature="Bfru0IEKOemIR0holGzQpGLbxZOzseZ+RxDoEN6xfSCHnl++Jdda3KKCESzBqP0qsDLMs0SlRaI/zryufEZ4Dw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.6</title>
       <sparkle:version>18</sparkle:version>
       <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
@@ -115,6 +131,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XTi5bYixS/+Ea4JL8QaEd44GrZnL5/XzPxOkTl5NCdp37VFhCawcTE6CjUaVRBcyrliSIKThU3EHdnDVZtrcCg==
-length: 10508
+edSignature: 7KX5thrk73oPV5JxNZQ0ts+ndYCdppeJjxp10YeS3dXIQTgautYRP4gvuwPnMpAv90q7HxzjHKznq+wOV6nICQ==
+length: 11969
 -->
