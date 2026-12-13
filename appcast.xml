@@ -6,6 +6,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.6.2</title>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.6.2&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Reminders sync&lt;/li&gt;
+&lt;li&gt;Automatically sends open tasks, including tasks without deadlines.&lt;/li&gt;
+&lt;li&gt;Imports new reminders from your designated Apple list into UniHub’s Inbox.&lt;/li&gt;
+&lt;li&gt;Syncs titles, notes, deadlines, priorities and completion status in both directions.&lt;/li&gt;
+&lt;li&gt;Prevents duplicate imports and leaves conflicts and deletions for manual review.&lt;/li&gt;
+&lt;li&gt;Adds a searchable Tags section in Tasks.&lt;/li&gt;
+
+&lt;li&gt;Calendar improvements&lt;/li&gt;
+&lt;ul&gt;
+&lt;li&gt;Drag across Day or Week to select a time block with 15-minute snapping.&lt;/li&gt;
+&lt;li&gt;Choose between creating an event or a task from that selection.&lt;/li&gt;
+&lt;li&gt;Create tasks and events directly from each Month cell.&lt;/li&gt;
+&lt;li&gt;Use ⇧⌘N to create a task.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;li&gt;Enable automatic sync&lt;/li&gt;
+In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and enable Sync automatically and Sync both ways.
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.6.2-20/UniHub-1.6.2-20.zip" length="15870916" type="application/octet-stream" sparkle:edSignature="0/d+cDhVCbTCf5VDTVKo0qqEoOmf33WuHRUJwE7wsI9E9GFS3tHXkwaatW9osbdJH9ooq2iKKGu7vSmCmmDmCA=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.6.1</title>
       <sparkle:version>19</sparkle:version>
       <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
@@ -131,6 +158,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7KX5thrk73oPV5JxNZQ0ts+ndYCdppeJjxp10YeS3dXIQTgautYRP4gvuwPnMpAv90q7HxzjHKznq+wOV6nICQ==
-length: 11969
+edSignature: mthazpJlD1KOcjno+EwAUIcKAaA3xStVmv1viu4PFhPTtLaL7p9Weu59bk5lIyR1JKrHtnajPaNtZt5qo2GgDg==
+length: 13625
 -->
