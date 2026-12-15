@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.6.3</title>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.6.3&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Calendar: in Day and Week, drag the top or bottom edge of an event to change when it starts or ends. Times snap to 15 minutes. For a repeating event you choose whether the change applies to this event only or to this and future events, and a clash with another booking asks before saving.&lt;/li&gt;
+  &lt;li&gt;Tasks: the search field is gone. The layout switch and New Task now sit on the title row. A tag chosen in the sidebar shows as a chip you can clear.&lt;/li&gt;
+  &lt;li&gt;A new window frame: a Quick Open field in the title bar, round back and forward buttons, New and Settings at the foot of the sidebar, a rounded workspace and cooler dark colours. Calendar Day and Week have taller hours, rounded event blocks and colour dots.&lt;/li&gt;
+  &lt;li&gt;Page controls now sit inside the page, next to the data they filter, on Current Term, Students, Teaching, Administration, Directory, Tasks and Grades.&lt;/li&gt;
+  &lt;li&gt;Leaving Grades no longer freezes the window. After scrolling a large gradebook, opening another page could take several seconds, or much longer after scrolling it more than once; it now takes about half a second. The same fix applies to the tables in Directory, Notes, Courses, Letters, Attachments and import previews, whose rows are now a little taller; Directory also scrolls twice as fast.&lt;/li&gt;
+  &lt;li&gt;On Grades, a long offering name is shortened instead of running under the next menu. The selection bar below Directory and the other tables now has its own background.&lt;/li&gt;
+  &lt;li&gt;Faster and more accurate Today: it reloads only the parts that changed, reads them in parallel, and now updates when grades or teaching records change.&lt;/li&gt;
+  &lt;li&gt;The calendar always shows the period you moved to, even when you move quickly between days or weeks.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.6.3-21/UniHub-1.6.3-21.zip" length="16049351" type="application/octet-stream" sparkle:edSignature="3wftIJnOAi2vj99G/8z8A9ruWLZVHvIMUsZiI3qbDmpWofs4HynJxvV3zaEovxEX7o270UmgjhULJ9/GZJL+Cg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.6.2</title>
       <sparkle:version>20</sparkle:version>
       <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
@@ -158,6 +177,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mthazpJlD1KOcjno+EwAUIcKAaA3xStVmv1viu4PFhPTtLaL7p9Weu59bk5lIyR1JKrHtnajPaNtZt5qo2GgDg==
-length: 13625
+edSignature: 3Il9AM1Df3PQjhCEsJ3sKUOkfS8f1WEaGpSbh9ROUyjVAE3ARikmso7CKu1uSXkfwt7lmvlyzJdR5VgX3xU3Aw==
+length: 16093
 -->
