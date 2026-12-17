@@ -6,6 +6,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.7</title>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.7&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Library: one set of folders for your letters, notes and files. Folders can hold other folders, and a letter, note or file can sit in more than one folder without being copied. The Library page shows everything together. You can filter it by kind, sort by name or date, and drag items between folders. Letters, Notes and Files each show the same folders.&lt;/li&gt;
+  &lt;li&gt;Files: the Attachments page is now Files, with My Library, Unfiled, folders and tags beside the list. Imports and drops go into the folder you are viewing. Select several files to file, tag or delete them at once. Files you add there are kept until you delete them.&lt;/li&gt;
+  &lt;li&gt;Tags: one set of tags for files, tasks, events and notes, with one picker and Manage Tags. Filters can require all of the chosen tags or any of them. Tags appear in the sidebar: each opens a page of its tasks, events, notes and files, and a new tag shows there at once. A #hashtag typed in text stays text until you convert it. Tags are never sent to Apple Calendar or Reminders.&lt;/li&gt;
+  &lt;li&gt;Deleting a folder asks whether to delete its contents too or keep them. Items that are also in another folder, or attached to a record, are always kept. Notes and letters go to Trash.&lt;/li&gt;
+  &lt;li&gt;Quick Open (⌘K) finds folders and tags, and shows where each folder sits.&lt;/li&gt;
+  &lt;li&gt;Settings ▸ Sidebar: show, hide and reorder pages and sections, sort sections, set how many rows each shows, and optionally show today's counts. New optional sections: Next tasks, Upcoming events, Recent notes, Recent files and Recently edited.&lt;/li&gt;
+  &lt;li&gt;Letter editor: list numbers and bullets are kept when a letter is reopened, text can be highlighted, and tables have more controls.&lt;/li&gt;
+  &lt;li&gt;Keyboard and VoiceOver on the Library page: ⌘N for a new note, ⇧⌘N for a new folder, ⌘↑ for the enclosing folder and ⇧⌘M to move. VoiceOver reads each item's kind and details and has a Folders rotor. With Reduce Motion on, moving between cards with the arrow keys no longer animates.&lt;/li&gt;
+  &lt;li&gt;Your database is upgraded the first time UniHub 1.7 opens, after a recovery point is saved.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.7-22/UniHub-1.7-22.zip" length="18127384" type="application/octet-stream" sparkle:edSignature="u+9waDh61UDiYfe9zngYIEpB/LSIpX8ThDXmJDzoxwyMPUCRCfm6iITsQEVZRPAC2Ybo6JQn30/kKKYodBNCDw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.6.3</title>
       <sparkle:version>21</sparkle:version>
       <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
@@ -177,6 +197,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3Il9AM1Df3PQjhCEsJ3sKUOkfS8f1WEaGpSbh9ROUyjVAE3ARikmso7CKu1uSXkfwt7lmvlyzJdR5VgX3xU3Aw==
-length: 16093
+edSignature: 8AvujJTKkMlzRq7mE/Gdin7EmIRCu/EsVzJ9I193rWyHGv+rjhRcZEspbxzh/2jnzCwHG2sjiyc8eO1u0VM/Bw==
+length: 18940
 -->
