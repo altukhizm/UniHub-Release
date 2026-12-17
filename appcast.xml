@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.7.1</title>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.7.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Notes and Letters: a note or letter you file in a folder now leaves the top row, as on the Library page and Files. The Notes and Letters rows show your top-level folders and the items in no folder.&lt;/li&gt;
+  &lt;li&gt;New All Notes and All Letters rows list every note or letter, filed or not.&lt;/li&gt;
+  &lt;li&gt;Searching or filtering from the top row still finds notes and letters in every folder. A note or letter opened from a link, Favorites or Quick Open is shown under All Notes or All Letters.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.7.1-23/UniHub-1.7.1-23.zip" length="18123056" type="application/octet-stream" sparkle:edSignature="6sJWL3hJWYAhRMOEZqTKBjiYkz0BG9WHHJzJTY8LUs1ceXou8sJUKNWIdJH1ThC8LQMtjiAIIK2cHyWo8yIPBA=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.7</title>
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
@@ -197,6 +211,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8AvujJTKkMlzRq7mE/Gdin7EmIRCu/EsVzJ9I193rWyHGv+rjhRcZEspbxzh/2jnzCwHG2sjiyc8eO1u0VM/Bw==
-length: 18940
+edSignature: wxcDqdv0vu2oGfNVy2cBPaI5YgIq8n4Ng2SkIhqptisXov6C7g0iTAC4FxgfWGQZVT7Xj4eOvCnnlkgC23OZBw==
+length: 20094
 -->
