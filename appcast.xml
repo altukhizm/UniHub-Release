@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.7.2</title>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.7.2&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Attendance: each status has its own coloured icon (Present, Absent, Late, Excused, Not Recorded). Rows for absent, late and excused students are tinted, and the session header counts each status.&lt;/li&gt;
+  &lt;li&gt;Sort the roster by status, with absent and late students first or present students first, or by name or institutional ID. Click a column header or use the Sort menu.&lt;/li&gt;
+  &lt;li&gt;Export the roster in its current order, the history or the summary to CSV or Excel.&lt;/li&gt;
+  &lt;li&gt;A Semester filter before Course and Section. Attendance opens on the current semester, as Grades does.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.7.2-24/UniHub-1.7.2-24.zip" length="18201443" type="application/octet-stream" sparkle:edSignature="otRAvoSnd4LoslG3ZWwosDFPkFJwHGVhyjIQR4GzEx1XMNDWaHCfz8IB/JYs6GZuI8x56ZGDuUpxr72RKXUHBg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.7.1</title>
       <sparkle:version>23</sparkle:version>
       <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
@@ -211,6 +226,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wxcDqdv0vu2oGfNVy2cBPaI5YgIq8n4Ng2SkIhqptisXov6C7g0iTAC4FxgfWGQZVT7Xj4eOvCnnlkgC23OZBw==
-length: 20094
+edSignature: WKII8LyXpStALTZGmKq5JfaR+0VN9OOdzahUYHuO6wPW9VMgeR4j7zTNCSgdHzwzM67iNtdOf+u6dP3QznO9Dg==
+length: 21357
 -->
