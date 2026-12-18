@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.7.3</title>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.7.3&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Attendance asks for a course or a section first, as Grades does, and loads only that course's or section's classes, so old classes are never loaded.&lt;/li&gt;
+  &lt;li&gt;Dragging a letter, note or file out of a folder now moves it, as in the Finder, including into a subfolder. Hold Option to add it to the other folder instead.&lt;/li&gt;
+  &lt;li&gt;Small windows: Attendance's toolbar, Institutions &amp;amp; units, Teaching and Reports fit without text breaking one letter per line or buttons being cut off.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.7.3-25/UniHub-1.7.3-25.zip" length="18273720" type="application/octet-stream" sparkle:edSignature="bLMBls30Ck3B3ApZI4Yk2I1P6/596lepfYh+K6/pw4GVSFFajdQ++1xJGuMPOL2fjDit1Cx7VdlET53PPun/DQ=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.7.2</title>
       <sparkle:version>24</sparkle:version>
       <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
@@ -226,6 +240,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WKII8LyXpStALTZGmKq5JfaR+0VN9OOdzahUYHuO6wPW9VMgeR4j7zTNCSgdHzwzM67iNtdOf+u6dP3QznO9Dg==
-length: 21357
+edSignature: wc0GsLq2HHqU8pFglwrRue5OgN+jkvsei6Af3cd9h28ZDVhhcEL2fz1ON9F4I7VJ//SE9oS2cocRL6dBChWtBw==
+length: 22516
 -->
