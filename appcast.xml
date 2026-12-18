@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.8</title>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.8&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;A new note editor: write notes in blocks you can move, with headings, lists, checklists, toggles, quotes, tables, pictures and links. Type / for the block menu. Arabic and English lines sit side by side, each in its own direction.&lt;/li&gt;
+  &lt;li&gt;Type # in a note to mention a person or any other record; it links the note to that record. Type @ for a date or time, and $ for a folder's name.&lt;/li&gt;
+  &lt;li&gt;Paste or drop pictures into a note. They are kept with UniHub's files and go into your backups.&lt;/li&gt;
+  &lt;li&gt;Existing notes stay as they are. Convert one to blocks from its top bar when you want to; its original text is kept.&lt;/li&gt;
+  &lt;li&gt;Export a note as PDF, Markdown, HTML or a UniHub note package, and import a package into another workspace.&lt;/li&gt;
+  &lt;li&gt;A wider sidebar, a larger search field and navigation buttons in the toolbar. In a narrow window the note's top bar shows icons instead of wrapping its labels.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.8-26/UniHub-1.8-26.zip" length="19551354" type="application/octet-stream" sparkle:edSignature="wOsbUZJkqgQU+vhkcrIdNGaFjhYPGkTAJnmk6MusTSV+TaJ84RnKI2bvmLM0NWHYHFxoTUPMOmlAa+rQSMa1Ag=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.7.3</title>
       <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
@@ -240,6 +257,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wc0GsLq2HHqU8pFglwrRue5OgN+jkvsei6Af3cd9h28ZDVhhcEL2fz1ON9F4I7VJ//SE9oS2cocRL6dBChWtBw==
-length: 22516
+edSignature: h3z46V+fqoDDLBPLypmh0//hZFwjwr4WAZzwS8nco++7/7PxW8dy246cjEIIRmjVS8qAhhJ6/lOeWtrYcfMlBg==
+length: 24124
 -->
