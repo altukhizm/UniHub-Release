@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.8.1</title>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.8.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;The search bar is back at the top of the window, centred over the page.&lt;/li&gt;
+  &lt;li&gt;The sidebar's icons and section headings line up on one left edge, with a little more room from the window's side.&lt;/li&gt;
+  &lt;li&gt;Typing in a note is smoother: UniHub no longer redraws the note window on every key.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.8.1-27/UniHub-1.8.1-27.zip" length="19556582" type="application/octet-stream" sparkle:edSignature="PrWUZSsbYmVU0Fb0dRFf1kmqMy5ezJuXduXkXVQbG3lwxj+UyY5p5UrTbejbzTEXTRHLvGt/9vvMdaiD9NESDA=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.8</title>
       <sparkle:version>26</sparkle:version>
       <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
@@ -257,6 +271,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: h3z46V+fqoDDLBPLypmh0//hZFwjwr4WAZzwS8nco++7/7PxW8dy246cjEIIRmjVS8qAhhJ6/lOeWtrYcfMlBg==
-length: 24124
+edSignature: hfTI08N9yR45fjHUUYAmwtSmP5IV2Iwc0uroRcjjKpY7TAlpSj1osxsvAwDp0KDfRy9dF71xXRLca/opcpNUDQ==
+length: 25087
 -->
