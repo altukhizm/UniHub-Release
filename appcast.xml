@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.8.2</title>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.8.2&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;A student's linked records show each course once, instead of once as a course and again as its offering.&lt;/li&gt;
+  &lt;li&gt;Tables and long code lines fit the page when a note is exported as PDF.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.8.2-28/UniHub-1.8.2-28.zip" length="19556855" type="application/octet-stream" sparkle:edSignature="YxtX3ufOACAy5pyHuwi3Mov9sbyr84lqObfthopx/+2o6+abNm9Ic99belqtKP+07MwgaYwyb6PBYZiH4pVSDw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.8.1</title>
       <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
@@ -271,6 +284,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hfTI08N9yR45fjHUUYAmwtSmP5IV2Iwc0uroRcjjKpY7TAlpSj1osxsvAwDp0KDfRy9dF71xXRLca/opcpNUDQ==
-length: 25087
+edSignature: l9+eA7B+nTR/O5sGjrFdfD2CerNiiR1cUCSKC4yGWvndZ1pWacOWtnzO+OMQR01i9rw2jDu+5T28wuK9EOzOAQ==
+length: 25932
 -->
