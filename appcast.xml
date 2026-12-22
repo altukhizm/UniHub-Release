@@ -6,6 +6,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.9</title>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.9&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;A new assistant on every page: click ✨ in the window bar or press ⌘J, then type what you want in plain English. It runs on your Mac with Apple Intelligence, and nothing leaves the computer.&lt;/li&gt;
+  &lt;li&gt;Ask it to do things: mark attendance ("present all except 23423"), enter grades in the open gradebook, add a task or event ("meeting with the dean tomorrow at 10"), move an event, or summarise an open note and turn it into tasks and events. It shows a plan first and changes nothing until you click Apply, and Undo reverses it.&lt;/li&gt;
+  &lt;li&gt;Ask it questions about your records, such as a student's attendance, a section's grades, today's classes or overdue tasks. Answers list the records, and clicking one opens it.&lt;/li&gt;
+  &lt;li&gt;The assistant refuses commands that delete or can't be undone. When a name matches several records, it asks which one you mean.&lt;/li&gt;
+  &lt;li&gt;If Apple Intelligence is busy or unavailable, the assistant says so in plain words, and a note's checklist items and dated lines still become tasks and events.&lt;/li&gt;
+  &lt;li&gt;Copy from any table: select rows and press ⌘C, or right-click and choose Copy, to copy names, IDs and the other values shown.&lt;/li&gt;
+  &lt;li&gt;One button style across the app: rounded pill buttons, with the main action in blue. View and filter choices (such as Active, Historical and All) are separate pills, and header filters are pill drop-downs.&lt;/li&gt;
+  &lt;li&gt;Calendar's view choice is a drop-down, and New task and New event are icon buttons. Tasks has Today beside the layout switch. The sidebar marks the open page with a blue icon, its + moved to the window bar beside ✨, and its settings button is a gear.&lt;/li&gt;
+  &lt;li&gt;Letterheads show a preview of the uploaded PDF, and "Replace PDF or Adjust Margins…" opens with the current PDF and the saved margins.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.9-29/UniHub-1.9-29.zip" length="20467545" type="application/octet-stream" sparkle:edSignature="EDylEd7LZRJksOpMdWWct6dAcMGndS622y4FbRBlhWMha4msBZFxUYsSSa5Zz2FY8HpKa+P05GlGpWiiPCJWDw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.8.2</title>
       <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
@@ -284,6 +304,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: l9+eA7B+nTR/O5sGjrFdfD2CerNiiR1cUCSKC4yGWvndZ1pWacOWtnzO+OMQR01i9rw2jDu+5T28wuK9EOzOAQ==
-length: 25932
+edSignature: 7kP87qdEriepaMKjpBECYsYougCy165bWxzgRaYn98aTxg44oN7B6J2v3HhrYt43tdVfIuI8XlJ1qJiDwOLVAQ==
+length: 28461
 -->
