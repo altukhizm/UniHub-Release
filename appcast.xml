@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.9.1</title>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.9.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Import &amp;amp; Export has moved to the sidebar under Reports. Favorites and saved links to it still work.&lt;/li&gt;
+  &lt;li&gt;Preview an export before saving it: the Export tab's Preview export button shows the file name, the number of rows, the columns and the values. Save export… then saves that file as CSV or Excel.&lt;/li&gt;
+  &lt;li&gt;Attendance sheet exports have their own filters. Choose a course, and optionally a semester and a section, then choose a class session.&lt;/li&gt;
+  &lt;li&gt;In the Students table, you can drag across part of a name or ID to select it and press ⌘C to copy only that text.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.9.1-30/UniHub-1.9.1-30.zip" length="20528921" type="application/octet-stream" sparkle:edSignature="PpK1Md/i7LeYI2mNFeNQyuM2TLXNrunAz9Wet7qeDkV4aKyfz8sgXr3TVifX024v5mEjvPtqmi9XnH9KqIfxAw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.9</title>
       <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
@@ -304,6 +319,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7kP87qdEriepaMKjpBECYsYougCy165bWxzgRaYn98aTxg44oN7B6J2v3HhrYt43tdVfIuI8XlJ1qJiDwOLVAQ==
-length: 28461
+edSignature: s6aY0Sg1RRBm2bfQ48v6S2pBBX8/8c/m5j+iXQ4X4R6yqTBHylqbEl37iPOx6rVemB5+J00RYPLMbXWzXXl8AQ==
+length: 29732
 -->
