@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.10</title>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.10&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Pictures in letters: insert, paste or drop a picture, align it, and set its size to 25%, 50%, 75% or 100%, or drag its handle. Pictures print and export with the letter.&lt;/li&gt;
+  &lt;li&gt;Pictures inside letters and notes no longer mix with your own files in Files.&lt;/li&gt;
+  &lt;li&gt;Notes and Letters now open on one list of everything, with each item's folders and tags shown on it. Click a folder or tag to filter by it. Folders are managed in Library.&lt;/li&gt;
+  &lt;li&gt;Letters can have tags, shared with your notes, files, tasks and events.&lt;/li&gt;
+  &lt;li&gt;The letter editor's folders, tags and unit are in the sidebar, and you can set the margins of each letter.&lt;/li&gt;
+  &lt;li&gt;People: the directory shows ID, email, phone, roles and status. Click a column header to sort.&lt;/li&gt;
+  &lt;li&gt;Lighter cards in Dark Mode.&lt;/li&gt;
+  &lt;li&gt;Uses less memory: a closed note no longer keeps its editor running. The Students table scrolls more smoothly.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.10-32/UniHub-1.10-32.zip" length="20778618" type="application/octet-stream" sparkle:edSignature="IRrs7qmjfGw7j1qfpS4/l6HHPLxzeEeYjpsNR4Rydv7xgvgndDPlknnTh//695GicVNf2niQPm1BrDODqdxgAg=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.9.2</title>
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
@@ -334,6 +353,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: O4LXWmEEWkqHcOV1Xff0nEppPfM2PBqWu7YuYeBQF8WBRibznW9XnaTZ8DPW7Asgh0Am8+wRllLkoeeLmdNzBA==
-length: 31120
+edSignature: 07lBQ0sJOFY0trjL/Co8sOmK4lTJ2bCwcke8Lx082DFIgkip+atgy+G/HbZzGa6GJY0yzC9CXU+vEZfk/bitCA==
+length: 32753
 -->
