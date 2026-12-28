@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>UniHub updates</description>
     <language>en</language>
     <item>
+      <title>UniHub 1.10.1</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;UniHub 1.10.1&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Files now opens on one list of all your files, with each file's folders and tags shown on it, as in Notes and Letters. Click a folder or tag to filter by it. Folders are managed in Library.&lt;/li&gt;
+  &lt;li&gt;Committees, Projects, Groups and Students: the details panel no longer covers the table in a narrow window.&lt;/li&gt;
+  &lt;li&gt;The bar for selected rows fits narrow windows: its commands share one Actions menu.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/altukhizm/UniHub-Release/releases/download/v1.10.1-33/UniHub-1.10.1-33.zip" length="20611175" type="application/octet-stream" sparkle:edSignature="rzD79AqwQ0huCKWMGI+1oVZJtg1kOImv/A5xDUN9jklUCXjGPLWfmb/zD4VX08oXnLt/4Dk9aw3msI+1Msd5Aw=="></enclosure>
+    </item>
+    <item>
       <title>UniHub 1.10</title>
       <sparkle:version>32</sparkle:version>
       <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
@@ -353,6 +367,6 @@ In Settings → Calendars &amp; Reminders, select your UniHub Reminders list and
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 07lBQ0sJOFY0trjL/Co8sOmK4lTJ2bCwcke8Lx082DFIgkip+atgy+G/HbZzGa6GJY0yzC9CXU+vEZfk/bitCA==
-length: 32753
+edSignature: 4/7ww4PpHMabOLovnN+TgEf5kS3dNja6bjZkuzmhzWJXB+fEybjcT43aZOt8M7DfTC6lPG2ve102OqXWKTo8CA==
+length: 33831
 -->
